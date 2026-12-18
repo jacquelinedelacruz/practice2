@@ -1,1 +1,2 @@
-# practice2This repo is for practicing Git.
+# practice2 
+This repo is for practicing Git.
